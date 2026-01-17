@@ -7,7 +7,7 @@ const server = http.createServer(app);
 
 const io = new Server(server, {
   cors: {
-    origin: ["https://YOURUSERNAME.github.io"], // or your full Pages origin
+    origin: ["https://fffaaabbb.github.io"], // or your full Pages origin
     methods: ["GET", "POST"]
   }
 });
